@@ -1,0 +1,34 @@
+<section class="forecast-page">
+    <h1 class="forecast-page__title">Forecast</h1>
+
+    <%= form_with(method: :get, class: "forecast-form") do %>
+        <div class="forecast-form__field">
+            <%= label_tag :address, "Enter Address:", class: "forecast-form__label" %>
+            <%= text_field_tag :address, params[:address], class: "forecast-form__input", placeholder: "123 Main St, City, ST" %>
+        </div>
+        <%= submit_tag "Get Forecast", class: "forecast-form__submit" %>
+    <% end %>
+
+    <%# Display the forecast if one has been retrieved %>
+    <% if @forecast %>
+        <section class="forecast-card" aria-live="polite">
+            <h2 class="forecast-card__title">Weather Forecast for <%= @geocode.postal_code %></h2>
+            <p class="forecast-card__cache">Is this result cached? <strong><%= @forecast_cache_exists %></strong></p>
+
+            <dl class="forecast-stats">
+                <div class="forecast-stats__row">
+                    <dt>Current Temperature</dt>
+                    <dd><%= @forecast[:temperature] %>°F</dd>
+                </div>
+                <div class="forecast-stats__row">
+                    <dt>High</dt>
+                    <dd><%= @forecast[:high] %>°F</dd>
+                </div>
+                <div class="forecast-stats__row">
+                    <dt>Low</dt>
+                    <dd><%= @forecast[:low] %>°F</dd>
+                </div>
+            </dl>
+        </section>
+    <% end %>
+</section>

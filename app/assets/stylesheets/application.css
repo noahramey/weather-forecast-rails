@@ -1,0 +1,91 @@
+/*
+ * This is a manifest file that'll be compiled into application.css.
+ *
+ * With Propshaft, assets are served efficiently without preprocessing steps. You can still include
+ * application-wide styles in this file, but keep in mind that CSS precedence will follow the standard
+ * cascading order, meaning styles declared later in the document or manifest will override earlier ones,
+ * depending on specificity.
+ *
+ * Consider organizing styles into separate files for maintainability.
+ */
+
+body {
+	font-family: Arial, sans-serif;
+	margin: 20px;
+	color: #222;
+}
+
+.forecast-page {
+    margin: 0 auto;
+	max-width: 640px;
+}
+
+.forecast-page__title {
+	margin-bottom: 12px;
+}
+
+.forecast-form {
+	margin-bottom: 16px;
+}
+
+.forecast-form__field {
+	margin-bottom: 8px;
+}
+
+.forecast-form__label {
+	display: block;
+	margin-bottom: 4px;
+}
+
+.forecast-form__input {
+	width: 100%;
+	box-sizing: border-box;
+	padding: 8px;
+	border: 1px solid #ccc;
+}
+
+.forecast-form__submit {
+	padding: 8px 12px;
+	border: 1px solid #888;
+    border-radius: 4px;
+	background: #f3f3f3;
+	cursor: pointer;
+}
+
+.forecast-card {
+	padding: 12px;
+	border: 1px solid #ddd;
+    border-radius: 4px;
+	background: #fafafa;
+}
+
+.forecast-card__title {
+	margin-top: 0;
+	margin-bottom: 8px;
+}
+
+.forecast-card__cache {
+	margin-bottom: 10px;
+	font-size: 0.9rem;
+	color: #555;
+}
+
+.forecast-stats {
+	margin: 0;
+	padding: 0;
+}
+
+.forecast-stats__row {
+	display: flex;
+	justify-content: space-between;
+	padding: 4px 0;
+}
+
+.forecast-stats__row dt,
+.forecast-stats__row dd {
+	margin: 0;
+}
+
+.forecast-stats__row dt {
+	color: #666;
+}
